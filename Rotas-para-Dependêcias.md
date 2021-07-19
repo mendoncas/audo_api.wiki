@@ -25,7 +25,7 @@ Requer o id da disciplina e o id da dependência e previne a criação de relaç
 }
 ```
 
-## GET discipline/dependency/:discipline_id
+## GET /discipline/dependency/:discipline_id
 Retorna todas as dependências de uma disciplina
 
 ### Response
